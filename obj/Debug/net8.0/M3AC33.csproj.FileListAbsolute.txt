@@ -1,0 +1,14 @@
+D:\Users\Alum\Desktop\M3AC33\bin\Debug\net8.0\M3AC33.exe
+D:\Users\Alum\Desktop\M3AC33\bin\Debug\net8.0\M3AC33.deps.json
+D:\Users\Alum\Desktop\M3AC33\bin\Debug\net8.0\M3AC33.runtimeconfig.json
+D:\Users\Alum\Desktop\M3AC33\bin\Debug\net8.0\M3AC33.dll
+D:\Users\Alum\Desktop\M3AC33\bin\Debug\net8.0\M3AC33.pdb
+D:\Users\Alum\Desktop\M3AC33\obj\Debug\net8.0\M3AC33.GeneratedMSBuildEditorConfig.editorconfig
+D:\Users\Alum\Desktop\M3AC33\obj\Debug\net8.0\M3AC33.AssemblyInfoInputs.cache
+D:\Users\Alum\Desktop\M3AC33\obj\Debug\net8.0\M3AC33.AssemblyInfo.cs
+D:\Users\Alum\Desktop\M3AC33\obj\Debug\net8.0\M3AC33.csproj.CoreCompileInputs.cache
+D:\Users\Alum\Desktop\M3AC33\obj\Debug\net8.0\M3AC33.dll
+D:\Users\Alum\Desktop\M3AC33\obj\Debug\net8.0\refint\M3AC33.dll
+D:\Users\Alum\Desktop\M3AC33\obj\Debug\net8.0\M3AC33.pdb
+D:\Users\Alum\Desktop\M3AC33\obj\Debug\net8.0\M3AC33.genruntimeconfig.cache
+D:\Users\Alum\Desktop\M3AC33\obj\Debug\net8.0\ref\M3AC33.dll
